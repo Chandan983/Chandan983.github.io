@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chandan Patel | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Chandan Rajnath Patel, a BSc IT student in Mumbai. One-page site with Home, About, Skills, Projects and Contact sections. Dark navy look with a cyan accent, similar to a classic developer portfolio template.">
+<style>
+:root{--bg:#0b1020;--card:#151c33;--text:#e8ecf8;--muted:#9aa5c4;--accent:#22d3ee;--line:#26304f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f5f7fc;--card:#fff;--text:#121a33;--muted:#56608066;--muted:#566080;--accent:#0891b2;--line:#dde3f2;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f5f7fc;--card:#fff;--text:#121a33;--muted:#566080;--accent:#0891b2;--line:#dde3f2;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b1020;--card:#151c33;--text:#e8ecf8;--muted:#9aa5c4;--accent:#22d3ee;--line:#26304f;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 5%;flex-wrap:wrap;gap:8px}
+.logo{font-size:1.5rem;font-weight:800;color:var(--accent);text-decoration:none}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+section{padding:80px 5%;max-width:1000px;margin:auto}
+h2{font-size:1.9rem;margin-bottom:28px}
+h2 span{color:var(--accent)}
+#home{min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+#home p.hi{color:var(--accent);font-weight:600}
+#home h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.15;margin:6px 0}
+#home h3{font-size:1.4rem;color:var(--muted);font-weight:500}
+#home p.tag{margin:18px 0 28px;color:var(--muted);max-width:520px}
+.btn{display:inline-block;background:var(--accent);color:#06222b;padding:12px 26px;border-radius:999px;font-weight:700;text-decoration:none;margin-right:10px}
+.btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h4{color:var(--accent);margin-bottom:6px;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}
+.card p,.card li{overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips span{background:var(--bg);border:1px solid var(--line);padding:5px 12px;border-radius:999px;font-size:.88rem}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);font-size:.92rem}
+.tw{overflow-x:auto}
+a{color:var(--accent)}
+footer{text-align:center;padding:30px 5%;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Chandan.</a>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <p class="hi">Hello, I’m</p>
+  <h1>Chandan Rajnath Patel</h1>
+  <h3>IT Student · Developer · Networking Enthusiast</h3>
+  <p class="tag">I build clean web experiences and enjoy working with networks, databases and Linux systems.</p>
+  <div><a class="btn" href="#projects">View My Work</a><a class="btn alt" href="#contact">Contact Me</a></div>
+</section>
+
+<section id="about">
+  <h2>About <span>Me</span></h2>
+  <div class="grid">
+    <div class="card"><h4>Name</h4><p>Chandan Rajnath Patel</p></div>
+    <div class="card"><h4>Location</h4><p>Mankhurd, Mumbai, Maharashtra</p></div>
+    <div class="card"><h4>Qualification</h4><p>B.Sc. Information Technology</p></div>
+    <div class="card"><h4>University</h4><p>Mumbai University (2024–2027)</p></div>
+    <div class="card"><h4>CGPI</h4><p>7.5</p></div>
+    <div class="card"><h4>Email</h4><p><a href="mailto:chandanpatel70901@gmail.com">chandanpatel70901@gmail.com</a></p></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h4>Soft Skills</h4>
+    <div class="chips"><span>Fast Learner</span><span>Customer Centric</span><span>Active Listener</span><span>Team Player</span><span>Problem Solving</span><span>Critical Thinking</span><span>Time Management</span><span>Adaptability</span></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Technical <span>Skills</span></h2>
+  <div class="grid">
+    <div class="card"><h4>Programming</h4><div class="chips"><span>Python</span><span>Java</span><span>DSA with Java</span></div></div>
+    <div class="card"><h4>Web</h4><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+    <div class="card"><h4>CCNA</h4><div class="chips"><span>Network Device Configuration</span><span>Network Access &amp; Wireless</span><span>Basic Network Security</span><span>IP Addressing &amp; Routing</span></div></div>
+    <div class="card"><h4>Other</h4><div class="chips"><span>SQL Database Management</span><span>TCP/IP</span><span>DNS</span><span>DHCP</span><span>Linux Administration</span><span>Windows Administration</span></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My <span>Projects</span></h2>
+  <div class="card">
+    <p>My projects live on GitHub. Browse my repositories to see my code in Python, Java and web development.</p>
+    <p style="margin-top:14px"><a class="btn" href="https://github.com/Chandan983" target="_blank" rel="noopener">Open GitHub</a></p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Get In <span>Touch</span></h2>
+  <div class="grid">
+    <div class="card"><h4>Email</h4><p><a href="mailto:chandanpatel70901@gmail.com">chandanpatel70901@gmail.com</a></p></div>
+    <div class="card"><h4>Phone</h4><p><a href="tel:+919082183378">+91 90821 83378</a></p></div>
+    <div class="card"><h4>LinkedIn</h4><p><a href="https://www.linkedin.com/in/chandan-patel-97a097351/" target="_blank" rel="noopener">chandan-patel</a></p></div>
+    <div class="card"><h4>GitHub</h4><p><a href="https://github.com/Chandan983" target="_blank" rel="noopener">Chandan983</a></p></div>
+  </div>
+</section>
+
+<footer>© 2026 Chandan Rajnath Patel. All rights reserved.</footer>
+</body>
+</html>
